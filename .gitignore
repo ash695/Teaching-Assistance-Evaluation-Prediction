@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (if large)
+data/*.csv
+data/*.zip
+
+# Results/outputs
+results/*.png
+results/*.pkl
+results/*.joblib
+*.h5
+
+# OS
+.DS_Store
+.env
